@@ -44,9 +44,9 @@ I plan to use this opportunity to work with hardware via i2c/gpio. I also want t
 N/A
 
 # Source Code Organization
-Buildroot or Yocto Repository will be hosted at [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-BrawlPaul)
+Buildroot Repository will be hosted at [Final Project Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-BrawlPaul)
 
-Snake game and drivers will be hosted in in a repository at [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-BrawlPaul)
+Snake game and drivers will be hosted in in a repository at [Final Project Drivers + Game Repo](https://github.com/BrawlPaul/ECEA-5307-FinalProject)
 
 # Schedule Page
 [Schedule Page](https://github.com/users/BrawlPaul/projects/1/views/1)
