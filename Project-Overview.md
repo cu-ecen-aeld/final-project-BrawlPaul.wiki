@@ -39,8 +39,7 @@ N/A
 The drivers will be derived from the aesdchar driver work in ECEA 5306
 
 # New Content
-I plan to use this opportunity to work with hardware via i2c/gpio. I also will utilize interrupts and timers in the kernel drivers
-
+I plan to use this opportunity to work with hardware via i2c/gpio. I also want to work with timers and threading in kernel space.
 # Shared Material
 N/A
 
