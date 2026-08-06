@@ -1,5 +1,5 @@
 # Overview
-This project aims to be a fully custom snake game.
+This project aims to be a fully custom snake game using tact switches and an i2c-based OLED
 
 ## Components
 
